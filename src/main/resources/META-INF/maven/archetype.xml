@@ -1,0 +1,9 @@
+<archetype>
+  <id>tema18_unit_test_cucumber</id>
+  <sources>
+    <source>src/main/java/App.java</source>
+  </sources>
+  <testSources>
+    <source>src/test/java/AppTest.java</source>
+  </testSources>
+</archetype>
